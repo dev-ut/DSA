@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/dev-ut/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2294-minimum-time-to-complete-trips](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/2294-minimum-time-to-complete-trips) |
 | [2432-number-of-zero-filled-subarrays](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/2432-number-of-zero-filled-subarrays) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/dev-ut/DSA/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Math
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/dev-ut/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1603-running-sum-of-1d-array](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/1603-running-sum-of-1d-array) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/dev-ut/DSA/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Design
 |  |
 | ------- |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-koko-eating-bananas](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0907-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/dev-ut/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [2294-minimum-time-to-complete-trips](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/2294-minimum-time-to-complete-trips) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/dev-ut/DSA/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Linked List
 |  |
 | ------- |
@@ -371,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/dev-ut/DSA/tree/master/0881-boats-to-save-people) |
 | [0891-score-after-flipping-matrix](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0891-score-after-flipping-matrix) |
 | [2126-destroying-asteroids](https://github.com/dev-ut/DSA/tree/master/2126-destroying-asteroids) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/dev-ut/DSA/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Sorting
 |  |
 | ------- |
@@ -390,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/dev-ut/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/dev-ut/DSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2126-destroying-asteroids](https://github.com/dev-ut/DSA/tree/master/2126-destroying-asteroids) |
+| [2448-minimum-cost-to-make-array-equal](https://github.com/dev-ut/DSA/tree/master/2448-minimum-cost-to-make-array-equal) |
 ## Backtracking
 |  |
 | ------- |
