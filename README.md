@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/dev-ut/DSA/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0735-asteroid-collision) |
 | [0794-swim-in-rising-water](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0794-swim-in-rising-water) |
+| [0812-largest-triangle-area](https://github.com/dev-ut/DSA/tree/master/0812-largest-triangle-area) |
 | [0861-score-after-flipping-matrix](https://github.com/dev-ut/DSA/tree/master/0861-score-after-flipping-matrix) |
 | [0875-longest-mountain-in-array](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0875-longest-mountain-in-array) |
 | [0881-boats-to-save-people](https://github.com/dev-ut/DSA/tree/master/0881-boats-to-save-people) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/dev-ut/DSA/tree/master/0189-rotate-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/dev-ut/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0812-largest-triangle-area](https://github.com/dev-ut/DSA/tree/master/0812-largest-triangle-area) |
 | [1013-fibonacci-number](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/1013-fibonacci-number) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/dev-ut/Prefix_Sum-Pattern1-/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/dev-ut/DSA/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
@@ -507,4 +509,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/dev-ut/DSA/tree/master/0098-validate-binary-search-tree) |
+## Geometry
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/dev-ut/DSA/tree/master/0812-largest-triangle-area) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/dev-ut/DSA/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
