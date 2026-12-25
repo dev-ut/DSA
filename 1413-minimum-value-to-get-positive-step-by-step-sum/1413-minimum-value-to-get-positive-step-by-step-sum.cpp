@@ -1,18 +1,37 @@
 class Solution {
 public:
+    
     int minStartValue(vector<int>& nums) 
     {
         int n = nums.size();
-        int sum = 0;
-        int mini = 0;
 
-        for(int i = 0; i < n; i++)
+        int stval = 1;
+
+        while(true)
         {
-            sum = sum + nums[i];
-            mini = min(mini, sum);
+            int sum = stval;
+            int i = 0;
+
+            while(i < n)
+            {
+                sum = sum + nums[i];
+
+                if(sum < 1)
+                {
+                    break;
+                }
+
+                i++;
+            }
+
+            if(i == n)
+            {
+                return stval;
+            }
+
+            stval++;
         }
 
-        return 1 - mini;
-        
+        return stval;
     }
 };
